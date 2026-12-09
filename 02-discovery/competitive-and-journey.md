@@ -5,7 +5,8 @@
 - **Goal, what is this user ultimately trying to achieve?:** Make fast, informed decisions using accurate, real-time information to keep fleet operations running smoothly.
 - **Friction, the main barrier (moment of misery) stopping them from succeeding:** During a time-sensitive route reassignment, the dispatcher updates RouteLogic, but the driver doesn't receive the change for 10–15 minutes and continues in the wrong direction. Unable to trust the system, the dispatcher relies on WhatsApp to coordinate drivers.
 - **External tools, the outside platforms or tools the user is forced to use:** WhatsApp
-- **The process, the 3 to 5 manual steps the user takes to get the job done:** 1. Updates RouteLogic	Reassigns a delivery route in the platform.
+- **The process, the 3 to 5 manual steps the user takes to get the job done:** 
+1. Updates RouteLogic	Reassigns a delivery route in the platform.
 2. Switches to WhatsApp	Opens the team's WhatsApp group to communicate the route change.
 3. Manually informs the driver	Sends the updated instructions directly to the driver.
 4. Checks for acknowledgment	Waits for the driver to confirm they received the message.
