@@ -15,6 +15,8 @@
 - **Core frustration, the exact moment the process feels most “broken”:** The dispatcher must manage the same operation across two systems instead of one.
 - **The evidence, a specific quote or behavior from the research that proves this:** "I reassign a route and the driver doesn't see it for ten, fifteen minutes. By then they've driven the wrong way. We keep a WhatsApp group as the real system."
 - **Your journey map, a shareable link, or the map file you committed (e.g. journey-map.html):** https://iweof-my.sharepoint.com/:u:/g/personal/maria_scharffenberg_ingka_ikea_com/IQDrOni8oorJQK2c5PIqiUkIAXHKUXNtxnqUZ_vUy60ytO8 
+<img width="1168" height="918" alt="image" src="https://github.com/user-attachments/assets/168654f4-4f5f-41a7-b9c4-4e48fbe63970" />
+
 
 # Competitive Analysis & Journey Map
 
