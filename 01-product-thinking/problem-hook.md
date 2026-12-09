@@ -26,7 +26,7 @@ _The specific point where the product fails the user, forcing a manual workaroun
 
 _One urgent sentence fusing the business risk and the user pain, your pitch for why this is the most important thing to work on right now._
 
-> We must protect RouteLogic's customer retention and market position by fixing the unreliable, overly complex experience that forces drivers and dispatchers to rely on WhatsApp, paper manifests, and manual workarounds instead of our platform.
+> We must solve the risk of losing customers to simpler competitors by addressing the friction, confusion, and inefficiency experienced by frontline users every day.
 
 ## 5. Value proposition
 
