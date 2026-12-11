@@ -8,29 +8,19 @@
 
 **Path:** RouteLogic Velocity (B2B)
 
-_One line on why you picked it._
-
 ## 2. The strategic crisis
-
-_The big-picture business risk. If the company does nothing for 12 months, what happens to its market position?_
 
 > Within 12 months, RouteLogic could lose its competitive differentiation as customers increasingly choose simpler, faster solutions, resulting in declining adoption, increased churn among strategic accounts, and reduced revenue growth.
 
 ## 3. The moment of misery
 
-_The specific point where the product fails the user, forcing a manual workaround (Google, spreadsheets, group texts, a competitor)._
-
 > The fleet coordinator is currently forced to copying route data into spreadsheets, messaging drivers for status updates, and searching through multiple screens or even trialing a competitor's tool just to complete a time-sensitive dispatch decision that should take seconds inside RouteLogic.
 
 ## 4. Problem hook
 
-_One urgent sentence fusing the business risk and the user pain, your pitch for why this is the most important thing to work on right now._
-
 > We must solve the risk of losing customers to simpler competitors by addressing the friction, confusion, and inefficiency experienced by frontline users every day.
 
 ## 5. Value proposition
-
-_Who it's for, the new value, and why it's urgent to launch now._
 
 > For operational users across enterprise delivery fleets, we will restore RouteLogic's core value of speed and efficiency by simplifying everyday workflows while preserving advanced capabilities, because failure to act now risks customer loss, declining engagement, and erosion of our competitive advantage.
 
