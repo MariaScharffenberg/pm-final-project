@@ -14,23 +14,6 @@
 6. Reconciles information	Checks RouteLogic against the information received from drivers.
 - **Core frustration, the exact moment the process feels most “broken”:** The dispatcher must manage the same operation across two systems instead of one.
 - **The evidence, a specific quote or behavior from the research that proves this:** "I reassign a route and the driver doesn't see it for ten, fifteen minutes. By then they've driven the wrong way. We keep a WhatsApp group as the real system."
-- **Your journey map, a shareable link, or the map file you committed (e.g. journey-map.html):** https://iweof-my.sharepoint.com/:u:/g/personal/maria_scharffenberg_ingka_ikea_com/IQDrOni8oorJQK2c5PIqiUkIAXHKUXNtxnqUZ_vUy60ytO8 
+- **Your journey map, a shareable link, or the map file you committed (e.g. journey-map.html):** https://github.com/MariaScharffenberg/pm-final-project/edit/main/02-discovery/RouteLogic Velocity _ Future State Journey.html 
+https://iweof-my.sharepoint.com/:u:/g/personal/maria_scharffenberg_ingka_ikea_com/IQDrOni8oorJQK2c5PIqiUkIAXHKUXNtxnqUZ_vUy60ytO8 
 <img width="1168" height="918" alt="image" src="https://github.com/user-attachments/assets/168654f4-4f5f-41a7-b9c4-4e48fbe63970" />
-
-
-# Competitive Analysis & Journey Map
-
-> **Module 2 · Lab 2 — ★ Deliverable 2.** Repo file `02-discovery/competitive-and-journey.md` — part of your submission.
-> Do the lab in the **Module 2 · Exercise 2 Guide** (linked from the Module 2 deck), then click **⬇ Download .md** — it saves as this exact file. Commit it here.
-> It becomes the **Competitive Analysis & Journey Map** slide of your Module 6 final deck. Builds on your `ai-synthesis.md` and your Module 1 `problem-hook.md`.
-
-## Responses
-
-- **Role, who are you solving for?:** _(not filled in)_
-- **Goal, what is this user ultimately trying to achieve?:** _(not filled in)_
-- **Friction, the main barrier (moment of misery) stopping them:** _(not filled in)_
-- **External tools the user is forced to use:** _(not filled in)_
-- **The process, the 3–5 manual steps they take:** _(not filled in)_
-- **Core frustration, where the process feels most "broken":** _(not filled in)_
-- **The evidence, a quote or behavior from the research:** _(not filled in)_
-- **Journey map, a shareable link or the map file you committed:** _(not filled in)_
