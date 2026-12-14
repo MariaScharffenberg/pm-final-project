@@ -1,45 +1,13 @@
-# Problem Hook & Value Proposition: [StreamLine / RouteLogic / your initiative]
+# Problem Hook & Value Proposition (Module 1)
 
-> **Module 1 · ★ Deliverable 1.** Repo file `01-product-thinking/problem-hook.md` — part of your submission.
-> Do the lab in the **Module 1 · Exercise 2 Guide** (linked from the Module 1 deck), then click **⬇ Download .md** — it saves as this exact file. Commit it here.
-> It becomes the **Problem, Value & Hypothesis** slide of your Module 6 final deck. (Your Module 1 · Exercise 1 discovery map lands in `strategic-map.md`.)
+## Responses
+- **Chosen path, which scenario are you committing to? (StreamLine or RouteLogic, or your own):** RouteLogic
+- **Strategic crisis, based on the brief, if the company does nothing for 12 months, what happens to its market position?:** Within 12 months, RouteLogic could lose its competitive differentiation as customers increasingly choose simpler, faster solutions, resulting in declining adoption, increased churn among strategic accounts and reduced revenue growth.
+- **Moment of misery, what is the user likely doing outside the product (Google, spreadsheets, a competitor) because your tool isn’t serving them?:** The fleet coordinator is copying route data into spreadsheets, messaging drivers for status updates, and searching through multiple screens or even trialing a competitor's tool just to complete a time-sensitive dispatch decision that should take seconds inside RouteLogic.
+- **Problem hook, summarize the business risk and user pain into one urgent sentence.:** We must solve the risk of losing customers to simpler competitors by addressing the friction, confusion, and inefficiency experienced by frontline users every day.
+- **Value proposition, based on the proposed initiative (Spotlight or Velocity), what is the new value and why is it urgent to launch now?:** For operational users across enterprise delivery fleets, we will restore RouteLogic's core value of speed and efficiency by simplifying everyday workflows while preserving advanced capabilities, because failure to act now risks customer loss, declining engagement, and erosion of our competitive advantage.
 
-## 1. Chosen scenario
-
-**Path:** RouteLogic Velocity (B2B)
-
-## 2. The strategic crisis
-
-> Within 12 months, RouteLogic could lose its competitive differentiation as customers increasingly choose simpler, faster solutions, resulting in declining adoption, increased churn among strategic accounts and reduced revenue growth.
-
-## 3. The moment of misery
-
-> The fleet coordinator is currently forced to copying route data into spreadsheets, messaging drivers for status updates, and searching through multiple screens or even trialing a competitor's tool just to complete a time-sensitive dispatch decision that should take seconds inside RouteLogic.
-
-## 4. Problem hook
-
-> We must solve the risk of losing customers to simpler competitors by addressing the friction, confusion, and inefficiency experienced by frontline users every day.
-
-## 5. Value proposition
-
-> For operational users across enterprise delivery fleets, we will restore RouteLogic's core value of speed and efficiency by simplifying everyday workflows while preserving advanced capabilities, because failure to act now risks customer loss, declining engagement, and erosion of our competitive advantage.
-
-## 6. Cold-read self-review
-
-_Read your hook back as a skeptical stakeholder. If you don't feel the urgency, that's your data._
-
-| Question | Your answer |
-|---|---|
-| Is the business risk high-stakes enough to justify a new initiative? | _____ |
-| Is the moment of misery systemic, or just an edge case? | _____ |
-| Does the value proposition actually remove the obstacle? | _____ |
-
-## 7. Finalized hypothesis _(complete in Module 3)_
-
-> Based on user interviews revealing that Fleet Dispatchers rely on WhatsApp because route changes take 8–15 minutes to reach drivers, supported by quantitative evidence of 31 minutes lost daily to manual workarounds and a 30-point decline in Coordinator NPS, I believe that simplifying route reassignment and providing reliable, real-time driver confirmations for Fleet Dispatchers will restore operational trust, eliminate duplicate coordination, and increase frontline adoption, reducing customer churn risk.
-
-Success will be measured by achieving a ≥90% in-platform route reassignment success rate, with drivers acknowledging changes within 60 seconds without manual workarounds. I will protect enterprise reporting satisfaction at ≥4.5/5 and make a go/no-go decision after an 8-week pilot involving at least 200 route reassignments across three enterprise fleets.
-
-## Link to full artifact
-
-_[link to your Problem Hook Builder export]_
+## Cold-read your own hook
+- **Is the business risk high enough to justify a new initiative, a high-stakes threat, or a minor inconvenience?:** Yes, the business risk is high as customers are already using other tools.
+- **Is the moment of misery a systemic problem or just an edge case?:** Systematic
+- **Does the value proposition actually remove the obstacle you identified, or is it a generic feature?:** Yes, it removes the obstacle identified.
