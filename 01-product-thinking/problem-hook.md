@@ -10,7 +10,7 @@
 
 ## 2. The strategic crisis
 
-> Within 12 months, RouteLogic could lose its competitive differentiation as customers increasingly choose simpler, faster solutions, resulting in declining adoption, increased churn among strategic accounts, and reduced revenue growth.
+> Within 12 months, RouteLogic could lose its competitive differentiation as customers increasingly choose simpler, faster solutions, resulting in declining adoption, increased churn among strategic accounts and reduced revenue growth.
 
 ## 3. The moment of misery
 
