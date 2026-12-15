@@ -15,8 +15,8 @@
 - **Did it underweight something your M3 cohort/funnel data strongly supports?:** Yes, B1 One-Click Compliance Checklist has stronger quantitative evidence than its position in the "next" bucket but since B1 will not move the success metric is will stay in the "next", but first.
 
 ## Generate your interactive roadmap
-- **My “Now” lane (this sprint), the 2 to 3 quick wins I’ll build first:** B6 · Driver Alert Notifications
-Directly addresses missing route-change alerts and the need for WhatsApp verification.
+- **My “Now” lane (this sprint), the 2 to 3 quick wins I’ll build first:** 
+B6 · Driver Alert Notifications, Directly addresses missing route-change alerts and the need for WhatsApp verification.
 - **What I cut, and the “no” I’m protecting the scope from:** 
 B2 · Smart Daily Report Auto-Fill, AI complexity is high; daily reporting does not solve the WhatsApp workaround.
 B3 · Shift Handoff Wizard, Reduces handoff friction but has limited impact on real-time route reassignment.
@@ -24,6 +24,7 @@ B7 · Contextual AI ETA Display, Low adoption and limited relevance to the route
 B8 · Fleet Analytics Manager View, Sales-driven enhancement with little frontline value; existing reporting must be protected, not expanded.
 
 - **Prototype/roadmap screenshot link (paste into your deliverables):** 
+
 https://github.com/MariaScharffenberg/pm-final-project/blob/main/04-roadmap/Driver_Notifications_Prototype.html
 
 https://github.com/MariaScharffenberg/pm-final-project/blob/main/04-roadmap/routelogic_velocity_roadmap.html
