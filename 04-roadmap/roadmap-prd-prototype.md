@@ -8,6 +8,9 @@
 
 _Future direction, key milestones, and phased execution over time._
 https://iweof-my.sharepoint.com/:u:/r/personal/maria_scharffenberg_ingka_ikea_com/Documents/Documents/Copilot/Created/routelogic_velocity_roadmap.html?d=wa8e9a2eefe8448388311de6f5d234025&csf=1&web=1&e=uaCccF
+
+<img width="793" height="853" alt="image" src="https://github.com/user-attachments/assets/4c1ef55e-8fb0-4e22-91df-35defa7bad44" />
+
 _____
 
 ## PRD snippets
