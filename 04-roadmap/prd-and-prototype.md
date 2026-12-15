@@ -258,4 +258,4 @@ Core principle: Unknown status must remain unknown, not be presented as success.
 ---
 **Builder hook:** Build a working prototype based on this PRD. Use the User Story as the core flow, Functional Requirements as build constraints, and prioritize speed and clarity over visual complexity.
 
-**Prototype:** 
+**Prototype:** https://github.com/MariaScharffenberg/pm-final-project/blob/main/04-roadmap/Driver_Notifications_Prototype.html
