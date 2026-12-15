@@ -24,6 +24,8 @@ B7 · Contextual AI ETA Display, Low adoption and limited relevance to the route
 B8 · Fleet Analytics Manager View, Sales-driven enhancement with little frontline value; existing reporting must be protected, not expanded.
 
 - **Prototype/roadmap screenshot link (paste into your deliverables):** 
+https://github.com/MariaScharffenberg/pm-final-project/blob/main/04-roadmap/Driver_Notifications_Prototype.html
+
 https://github.com/MariaScharffenberg/pm-final-project/blob/main/04-roadmap/routelogic_velocity_roadmap.html
 
 <img width="793" height="853" alt="image" src="https://github.com/user-attachments/assets/4c1ef55e-8fb0-4e22-91df-35defa7bad44" />
