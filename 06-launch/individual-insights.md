@@ -6,18 +6,17 @@
 
 ## Friction points
 
-_The biggest technical or strategic challenge you faced while developing your product concept._
+I found it challenging to balance the user feedback with what the data was showing, especially when the findings pointed in different directions. Working through this helped me become more structured in identifying the most important problems and deciding what needed to be addressed first.
 
 _____
 
 ## Key learnings
 
-_A few surprising discoveries or insights you gained from the course overall._
-
+One of my key learnings was that good product management is as much about deciding what not to build as deciding what to build. By continuously referring back to the problem hook, value proposition and success metrics, we can challenge assumptions, make better prioritization decisions and avoid scope creep. What surprised me was how easily even valuable features can distract us from solving the actual problem.
 _____
 
 ## Aha! moment
 
-_Your main "aha" moment during the project process._
+What really changed my thinking was realizing how easy it is to lose sight of the original problem as product development progresses. Having a clear problem hook, value proposition, primary success metric and guardrail metric gives us a constant reference point to challenge decisions, stay within scope and make sure we're delivering meaningful value.
 
 _____
